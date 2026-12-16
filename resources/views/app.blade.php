@@ -3,23 +3,11 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Holton LLC — software, infrastructure, and a technology blog.">
+        <meta name="description" content="holton.xyz">
 
         <link rel="icon" href="/favicon.ico" sizes="any">
         <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
         <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-        {{-- Apply the saved appearance (or the system preference) before first paint to avoid a flash. --}}
-        <script>
-            (function () {
-                let appearance = "system";
-                try {
-                    appearance = localStorage.getItem("appearance") || "system";
-                } catch (e) {}
-                const dark = appearance === "dark" || (appearance === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
-                document.documentElement.classList.toggle("dark", dark);
-            })();
-        </script>
 
         @fonts
 
