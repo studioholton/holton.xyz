@@ -1,6 +1,6 @@
-FROM node:24.22.3-alpine3.24 AS node
+FROM node:24.24.0-alpine3.25 AS node
 
-FROM php:8.5.13-fpm-alpine3.24
+FROM php:8.6.1-fpm-alpine3.25
 
 # bring in nodejs and npm from the official node image (alpine's apk package lags behind)
 COPY --from=node /usr/local/bin/node /usr/local/bin/node

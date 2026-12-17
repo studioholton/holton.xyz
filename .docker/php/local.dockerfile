@@ -1,4 +1,4 @@
-FROM php:8.5.13-fpm-alpine3.24
+FROM php:8.6.1-fpm-alpine3.25
 
 # Local development image: the app is bind-mounted at /var/www/html by
 # .docker/docker-compose.yml, so only the runtime (extensions, Relay, Xdebug) is baked in.

@@ -1,4 +1,4 @@
-FROM ghcr.io/jordanholton/holton.xyz/holton-xyz-php-base-85:v1.0.0
+FROM ghcr.io/studioholton/holton.xyz/holton-xyz-php-base-86:v1.0.0
 
 # copy the setup scripts
 WORKDIR /tmp
