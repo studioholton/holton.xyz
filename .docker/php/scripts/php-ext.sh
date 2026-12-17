@@ -64,7 +64,9 @@ php -r 'exit(extension_loaded("relay") ? 0 : 1);' || { echo "ERROR: relay did no
 # Install the php extensions needed by the app - pcntl lets queue workers
 # honor job timeouts and stop cleanly on SIGTERM when a pod is replaced.
 echo "Installing core PHP extensions..."
-docker-php-ext-install zip \
+# mbstring is no longer bundled in the official PHP 8.6 images (needs oniguruma).
+docker-php-ext-install mbstring \
+                       zip \
                        pdo_mysql \
                        pdo_pgsql \
                        ldap \

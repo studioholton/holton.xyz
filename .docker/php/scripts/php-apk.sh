@@ -3,6 +3,7 @@ apk update
 
 #grab the dependencies needed by php apps
 apk add mysql-client \
+        oniguruma-dev \
         openssh-client \
         unzip \
         zlib-dev \
