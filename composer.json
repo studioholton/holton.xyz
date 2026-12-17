@@ -9,8 +9,8 @@
     ],
     "license": "MIT",
     "require": {
-        "php": "^8.5.12",
-        "cachewerk/relay": "^0.60",
+        "php": "^8.6",
+        "cachewerk/relay": "^0.63",
         "inertiajs/inertia-laravel": "^3.0",
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
@@ -107,7 +107,7 @@
             "php-http/discovery": true
         },
         "platform": {
-            "ext-relay": "0.60.0"
+            "ext-relay": "0.63.0"
         }
     },
     "minimum-stability": "stable"

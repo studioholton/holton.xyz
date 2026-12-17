@@ -1,4 +1,4 @@
-FROM php:8.5.13-fpm-alpine3.24
+FROM php:8.6.1-fpm-alpine3.25
 
 # Local, self-contained image that runs like the deployed one (code baked in,
 # no Xdebug). Used by .docker/docker-compose-server.yml; build assets and

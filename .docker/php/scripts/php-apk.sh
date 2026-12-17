@@ -13,8 +13,6 @@ apk add mysql-client \
         procps \
         libstdc++ \
         libgcc \
-        libmcrypt-dev \
-        libmcrypt \
         libltdl \
         libtool \
         libpng-dev \

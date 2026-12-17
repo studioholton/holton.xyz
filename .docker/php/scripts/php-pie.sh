@@ -1,7 +1,7 @@
 echo "Installing PIE (PHP Installer for Extensions)..."
 
 # Download a pinned PIE PHAR release
-PIE_VERSION="${PIE_VERSION:-1.5.3}"
+PIE_VERSION="${PIE_VERSION:-1.6.4}"
 PIE_URL="https://github.com/php/pie/releases/download/${PIE_VERSION}/pie.phar"
 
 echo "Downloading PIE ${PIE_VERSION}..."
